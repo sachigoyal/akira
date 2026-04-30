@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=sachigoyal&project=akira&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # Akira
 
 A modern SaaS starter kit built with Next.js, Tailwind CSS, and shadcn/ui. Auth, payments, database, and email — all pre-configured so you can skip the setup and start building.
